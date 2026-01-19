@@ -1,0 +1,33 @@
+jk-website-2026/
+├──build
+├──node_modules/
+├── public/
+│   └── index.html
+├── src/
+│   ├── components/
+│   │   ├── Footer.js
+│   │   ├── Footer.module.css
+│   │   ├── Header.css
+│   │   ├── Header.js
+│   │   ├── Nav.css
+│   │   └── Nav.js
+│   ├── pages
+│   │   ├── Contact.js
+│   │   └── Projects.js
+│   ├── App.css
+│   ├── App.js
+│   ├── App.test.js
+│   ├── index.css
+│   ├── index.js
+│   ├── logo.svg
+│   ├── reportWebVitals.js
+│   ├── setupTests.js
+│   ├── .gitignore
+│   ├── package-lock.json
+│   ├── package.json
+│   ├── README.md
+
+│   ├── memo.txt
+│   ├── xxxx.png
+│   ├── 
+│   ├── 
