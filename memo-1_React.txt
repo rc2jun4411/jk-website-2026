@@ -729,4 +729,4 @@ Contact.js にフォームを追加してみる？
 どこからでも案内するよ、冒険はまだまだこれからだ〜！🦊🍃
 
 actions;
-5. Github, repository更新
+5. Github, repository更新 4th commit
