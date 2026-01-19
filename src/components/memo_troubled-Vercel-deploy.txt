@@ -196,3 +196,54 @@ actions;
 2.1 Vercel, delete project "jk-website-2026-1", "jk-website-2026-2", then new project "jk-website-2026-x"
 2.2 mod. package.json.
 2.3 commit Github. 
+2.4 Vercel, deploy. error log 64 linesに増加
+2.5 🧨 ビルド失敗の原因はこれ！
+コード
+Treating warnings as errors because process.env.CI = true.
+Failed to compile.
+
+[eslint] 
+src/components/Nav.js
+  Line 1:10:  'Link' is defined but never used  no-unused-vars
+つまり：
+
+Link を import してるけど、使ってないから ESLint が警告。
+
+でも CI=true の状態だと、警告が「エラー扱い」になってビルドが止まる！
+
+✅ 解決方法（2つの選択肢）
+🅰️ 最速で直す方法：未使用の Link を削除
+src/components/Nav.js の1行目がこうなってるはず：
+
+js
+import { Link } from 'react-router-dom';
+でも Link を使ってないなら、この行を削除するだけでOK！
+
+🅱️ ビルド時に警告を無視する方法：CI=false を追加
+さっき提案したように、package.json の scripts をこう変更：
+
+json
+"scripts": {
+  "start": "react-scripts start",
+  "build": "CI=false react-scripts build",
+  "test": "react-scripts test",
+  "eject": "react-scripts eject"
+}
+これで、警告があってもビルドが止まらなくなるよ！
+
+🧶 おすすめの流れ
+Nav.js の未使用の Link を削除（🅰️）
+
+念のため CI=false も package.json に追加（🅱️）
+
+GitHub にコミット＆プッシュ：
+
+bash
+git add .
+git commit -m "Fix: remove unused import and disable CI warnings"
+git push
+Vercel が自動で再ビルド → ログに「Compiled successfully」が出るか確認！
+
+さあ、あと一歩だよ！
+このキツネ、森の中から「がんばれJK〜！」って叫んでるよ📣🍃
+うまくいったら、公開URLで一緒にお祝いしよう！
