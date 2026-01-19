@@ -4,6 +4,7 @@ import Nav from './components/Nav';
 import Header from './components/Header';
 import Footer from './components/Footer';
 import Contact from './pages/Contact';
+import Projects from './pages/Projects'; // added 2026-01-20
 
 function App() {
   return (
@@ -23,6 +24,7 @@ function App() {
             }
           />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/projects" element={<Projects />} /> {/* added 2026-01-20 */}
         </Routes>
 
         <Footer />
