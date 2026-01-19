@@ -729,6 +729,7 @@ Contact.js にフォームを追加してみる？
 どこからでも案内するよ、冒険はまだまだこれからだ〜！🦊🍃
 
 actions;
+<<<<<<< HEAD
 5. 再度build
 5.0 jsonの記述内容を確認；
   package.json;
@@ -857,3 +858,6 @@ webpack compiled successfully
 
 
  
+=======
+6. Github, repository更新
+
