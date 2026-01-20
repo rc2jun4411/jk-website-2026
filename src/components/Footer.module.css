@@ -1,0 +1,80 @@
+/* .footer {
+    background-color: white;
+    color: cyan;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+} */
+
+/* .footer {
+    border: 3px dashed red !important;
+    background-color: yellow !important;
+    color: red !important;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+} */
+
+/* .footer {
+    background-color: yellow !important;
+    color: red !important;
+    border: 3px dashed red !important;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+} */
+
+.footer {
+    background-color: rgba(240, 196, 196, 0.9);
+    color: cyan;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* 
+
+/* ライトモード用 */
+/* @media (prefers-color-scheme: light) {
+    .footer {
+        background-color: rgba(255, 255, 255, 0.95);
+        color: #007C91;
+    }
+} */
+
+/* ダークモード用 */
+/*
+@media (prefers-color-scheme: dark) {
+    .footer {
+        background-color: #222;
+        color: #00e0ff;
+    }
+}
+*/
