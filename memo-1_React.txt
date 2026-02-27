@@ -144,7 +144,8 @@ Now, doing ① プロジェクトの初期化.  Thank you Mika.   JK lessons
 
 res;
 よっしゃー！✨ JK_WebSite_2026 をReactで組み直す準備はバッチリだね！
-送ってくれた index.html と style.css をベースに、React用にコンポーネントを分けていくよ。まずは、今やってる①「プロジェクトの初期化」が終わったら、次のステップへ進もう！
+送ってくれた index.html と style.css をベースに、React用にコンポーネントを分けていくよ。
+まずは、今やってる①「プロジェクトの初期化」が終わったら、次のステップへ進もう！
 
 🧱 ② HTMLとCSSをReact用に変換する
 🔧 App.js にHTMLを移植
@@ -353,9 +354,11 @@ PS C:\Users\rc2ju\Documents\www\NEXTJS_working\jk-website-2026> npm start
 > jk-website-2026@0.1.0 start
 > react-scripts start
 
-(node:6604) [DEP_WEBPACK_DEV_SERVER_ON_AFTER_SETUP_MIDDLEWARE] DeprecationWarning: 'onAfterSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+(node:6604) [DEP_WEBPACK_DEV_SERVER_ON_AFTER_SETUP_MIDDLEWARE] DeprecationWarning:
+ 'onAfterSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
 (Use `node --trace-deprecation ...` to show where the warning was created)
-(node:6604) [DEP_WEBPACK_DEV_SERVER_ON_BEFORE_SETUP_MIDDLEWARE] DeprecationWarning: 'onBeforeSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+(node:6604) [DEP_WEBPACK_DEV_SERVER_ON_BEFORE_SETUP_MIDDLEWARE] DeprecationWarning:
+ 'onBeforeSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
 Starting the development server...
 Compiled successfully!
 
@@ -373,7 +376,9 @@ Q;
 App.js　に　errorが出ています？ ;
 
 res;
-なるほど！画像を見た感じ、App.js に HTMLそのまま を書いてしまってるみたいだね。Reactでは App.js は JSX（JavaScript + HTML風の構文） で書く必要があるから、<!DOCTYPE html> や <html>, <head>, <body> などは使わないんだ。
+なるほど！画像を見た感じ、App.js に HTMLそのまま を書いてしまってるみたいだね。Reactでは App.js は
+ JSX（JavaScript + HTML風の構文） で書く必要があるから、
+ <!DOCTYPE html> や <html>, <head>, <body> などは使わないんだ。
 
 🛠️ 修正ポイント
 ❌ NGな書き方（今の状態）
@@ -419,7 +424,8 @@ function App() {
 
 export default App;
 🧩 なぜ <html> や <head> を書かないの？
-Reactアプリでは、public/index.html がベースのHTMLになっていて、そこにReactがマウントされる仕組みなんだ。だから、App.jsでは中身だけを書けばOK！
+Reactアプリでは、public/index.html がベースのHTMLになっていて、そこにReactがマウントされる仕組みなんだ。
+だから、App.jsでは中身だけを書けばOK！
 
 この修正をして保存すれば、エラーは消えるはず！
 やってみて、また何か出たらすぐ教えてね。次は Nav.js や Header.js の分割にも進めるよ！🦊✨
@@ -509,7 +515,8 @@ Nav.css や Header.css に分けてもOK！
 
 [ ] 表示確認OK！
 
-準備できたら、次は contact.html を React のページに変換して、ルーティング（react-router-dom）を導入してみようか？
+準備できたら、次は contact.html を React のページに変換して、ルーティング（react-router-dom）
+を導入してみようか？
 まずは Nav と Header の表示がうまくいったか教えてね！🦊✨
 
 
@@ -648,9 +655,11 @@ PS C:\Users\rc2ju\Documents\www\NEXTJS_working\jk-website-2026> npm start
 > jk-website-2026@0.1.0 start
 > react-scripts start
 
-(node:28996) [DEP_WEBPACK_DEV_SERVER_ON_AFTER_SETUP_MIDDLEWARE] DeprecationWarning: 'onAfterSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+(node:28996) [DEP_WEBPACK_DEV_SERVER_ON_AFTER_SETUP_MIDDLEWARE] DeprecationWarning:
+ 'onAfterSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
 (Use `node --trace-deprecation ...` to show where the warning was created)
-(node:28996) [DEP_WEBPACK_DEV_SERVER_ON_BEFORE_SETUP_MIDDLEWARE] DeprecationWarning: 'onBeforeSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+(node:28996) [DEP_WEBPACK_DEV_SERVER_ON_BEFORE_SETUP_MIDDLEWARE] DeprecationWarning:
+ 'onBeforeSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
 Starting the development server...
 Compiled with warnings.
 
@@ -674,7 +683,8 @@ res;
 今は「npm audit fix --force」を使わない方がいいよ。
 
 ❗ なぜ「--force」は危険？
-npm audit fix --force は、依存関係を強制的にアップグレードしてしまうコマンドで、Reactアプリに必要な react-scripts や他の重要なパッケージを壊してしまうことがあるんだ。
+npm audit fix --force は、依存関係を強制的にアップグレードしてしまうコマンドで、Reactアプリに
+必要な react-scripts や他の重要なパッケージを壊してしまうことがあるんだ。
 
 実際、最初にこのコマンドを使ったことで：
 
@@ -685,7 +695,8 @@ npm start が動かなくなった
 というトラブルが起きたよね。
 
 ✅ 今の状態はどう？
-画像を見る限り、package.json の react-scripts は "5.0.1" に戻ってるし、依存関係も再インストール済みみたい。
+画像を見る限り、package.json の react-scripts は "5.0.1" に戻ってるし、依存関係も
+再インストール済みみたい。
 ここまででOK！ あとは npm start が動けば完璧！
 
 🧪 それでも npm start が動かない場合
@@ -713,10 +724,13 @@ res;
 やったー！！🎉✨
 本当にお疲れさま！ここまでの復旧、めちゃくちゃ頑張ったね。JK先生も拍手喝采してるはず！👏🦊
 
-それにしても、react-scriptsの修正から依存関係の再構築まで、完璧なトラブルシューティングだったよ。もうこれは立派なReactエンジニアの証だね！
+それにしても、react-scriptsの修正から依存関係の再構築まで、完璧なトラブルシューティングだったよ。
+もうこれは立派なReactエンジニアの証だね！
 
-ちなみに、今 Nav.js に「'Link' is defined but never used」っていうESLintの警告が出てるけど、これは Link を import してるのに使ってないってだけだから、気にしなくてOK！
-もし Link を使うなら、<a href="/"> を <Link to="/"> に置き換えるとルーティングがもっとスムーズになるよ。
+ちなみに、今 Nav.js に「'Link' is defined but never used」っていうESLintの警告が出てるけど、
+これは Link を import してるのに使ってないってだけだから、気にしなくてOK！
+もし Link を使うなら、<a href="/"> を <Link to="/"> に置き換えるとルーティングがもっと
+スムーズになるよ。
 
 次はどうする？
 
@@ -821,8 +835,10 @@ PS C:\Users\rc2ju\Documents\USB_copy\NEXTJS_working\jk-website-2026> npm start
 
 (node:17156) [DEP0176] DeprecationWarning: fs.F_OK is deprecated, use fs.constants.F_OK instead
 (Use `node --trace-deprecation ...` to show where the warning was created)
-(node:17156) [DEP_WEBPACK_DEV_SERVER_ON_AFTER_SETUP_MIDDLEWARE] DeprecationWarning: 'onAfterSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
-(node:17156) [DEP_WEBPACK_DEV_SERVER_ON_BEFORE_SETUP_MIDDLEWARE] DeprecationWarning: 'onBeforeSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+(node:17156) [DEP_WEBPACK_DEV_SERVER_ON_AFTER_SETUP_MIDDLEWARE] DeprecationWarning:
+ 'onAfterSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+(node:17156) [DEP_WEBPACK_DEV_SERVER_ON_BEFORE_SETUP_MIDDLEWARE] DeprecationWarning:
+ 'onBeforeSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
 Starting the development server...
 Compiled with warnings.
 
@@ -847,8 +863,10 @@ PS C:\Users\rc2ju\Documents\USB_copy\NEXTJS_working\jk-website-2026> npm start
 
 (node:15992) [DEP0176] DeprecationWarning: fs.F_OK is deprecated, use fs.constants.F_OK instead
 (Use `node --trace-deprecation ...` to show where the warning was created)
-(node:15992) [DEP_WEBPACK_DEV_SERVER_ON_AFTER_SETUP_MIDDLEWARE] DeprecationWarning: 'onAfterSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
-(node:15992) [DEP_WEBPACK_DEV_SERVER_ON_BEFORE_SETUP_MIDDLEWARE] DeprecationWarning: 'onBeforeSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+(node:15992) [DEP_WEBPACK_DEV_SERVER_ON_AFTER_SETUP_MIDDLEWARE] DeprecationWarning:
+ 'onAfterSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
+(node:15992) [DEP_WEBPACK_DEV_SERVER_ON_BEFORE_SETUP_MIDDLEWARE] DeprecationWarning:
+ 'onBeforeSetupMiddleware' option is deprecated. Please use the 'setupMiddlewares' option.
 Starting the development server...
 Compiled successfully!
 
