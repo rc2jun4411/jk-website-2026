@@ -25,4 +25,4 @@ To create a production build, use npm run build.
 webpack compiled successfully
 
 2. "Ctrl + click(On Your Network:  http://192.168.56.1:3000)"　で Browserが開く
-                                    ↑ここを click
+                                    ↑ここを ctrl + click

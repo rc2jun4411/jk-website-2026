@@ -1,0 +1,7 @@
+.nav {
+  background-color: rgba(91, 233, 179, 0.9);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
