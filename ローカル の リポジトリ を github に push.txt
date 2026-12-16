@@ -19,17 +19,47 @@ git remote add と git push を実行すれば反映できます。
 2. ローカルでコミットまで済ませるbash
 cd プロジェクトのフォルダ
 git init                  # まだ未初期化の場合のみ => pass
+
+bash
 git add .                 #                      => 
-git commit -m "first commit"
+  warning: in the working copy of 'src/index.css', LF will be replaced 
+	         by CRLF the next time Git touches it
 
+bash
+git commit -m "14th commit" => 
+  [master ae2d217] 14th commit
+ 1 file changed, 36 insertions(+)
 
-3. ブランチ名を main に揃える（必要に応じて）bash
+3. ブランチ名を main に揃える（必要に応じて）=> pass
+bash
 git branch -M main
 
 
-4. GitHubのURLを紐づけてpushbash
+4. GitHubのURLを紐づけてpush
+bash
 git remote add origin https://github.com
+  >git remote add origin https://github.com/rc2jun4411/jk-website-2026 =>
+   error: remote origin already exists.
+    => 1.が済なら、不要 !!
+
+bash
 git remote -v             # URL確認
+origin  https://github.com/rc2jun4411/jk-website-2026.git (fetch)
+origin  https://github.com/rc2jun4411/jk-website-2026.git (push)
+
+5.1 GitHub Desktop（紫色のicon）確認 => ok!
+5.2 VScode, clone repository 確認 => ok!
+5.3 Vercel 連携 => 
+5.3.1 open vercel @https://vercel.com/rc2jun4411, then click top right button "+ Create New"
+5.3.2 select Project in the pulldown menu, will open "Import Git Repository" list.
+5.3.3 click button "Import(白色)" will open "New Project"
+5.3.4 at bottom, click button "Deploy(白色)", will open "Verify Your Identity"  
+      click button "Use Passkey(白色)"
+　  error? No Production Deployment  
+
+
+
+以下、不要
 git push -u origin main   # 初回は -u を付けると次回から git push だけでOK
 
 2回目以降は変更して git add . → git commit -m "内容" → git push だけで大丈夫です。
