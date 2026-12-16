@@ -1,4 +1,8 @@
 How to start "jk-website-2026"
+2026-12-15
+
+C:\Users\rc2ju\Desktop\www\NEXTJS_working
+  \jk-website-2026\memo-png\memo_how_to_start_onto_browser.txt
 
 1. at terminal > npm start
 PS C:\Users\rc2ju\Documents\www\NEXTJS_working\jk-website-2026> npm start     

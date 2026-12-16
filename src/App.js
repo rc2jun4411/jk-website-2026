@@ -1,3 +1,4 @@
+// C:\Users\rc2ju\Desktop\www\NEXTJS_working\jk-website-2026\src\App.js
 import './App.css';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Nav from './components/Nav';
