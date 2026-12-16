@@ -1,0 +1,36 @@
+ローカル の リポジトリ を github に push
+2026-12-16
+
+
+AI による概要
+
+GitHubに空のリポジトリを作成したあと、ローカルのプロジェクトフォルダで 
+git remote add と git push を実行すれば反映できます。
+
+手順
+
+1. GitHubで空のリポジトリを作成
+	• open GitHub @https://github.com/rc2jun4411/jk-website-2026
+	  1.1 右上の「+」→「New repository」から名前を決めて作成します。=> jk-website-2026
+	  1.2 READMEや .gitignore は入れず、空のまま作るのが無難です。=> 空
+    1.3 右下の button "Creating repository(緑色)" click 
+		    => ok! @https://github.com/rc2jun4411?tab=repositories
+
+2. ローカルでコミットまで済ませるbash
+cd プロジェクトのフォルダ
+git init                  # まだ未初期化の場合のみ => pass
+git add .                 #                      => 
+git commit -m "first commit"
+
+
+3. ブランチ名を main に揃える（必要に応じて）bash
+git branch -M main
+
+
+4. GitHubのURLを紐づけてpushbash
+git remote add origin https://github.com
+git remote -v             # URL確認
+git push -u origin main   # 初回は -u を付けると次回から git push だけでOK
+
+2回目以降は変更して git add . → git commit -m "内容" → git push だけで大丈夫です。
+
